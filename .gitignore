@@ -51,3 +51,24 @@ compile_commands.json
 
 core
 core.*
+
+
+# ========================================
+# 第 3 章实验生成的可执行文件
+# ========================================
+
+chapter03/03_return_0/main_return_0
+chapter03/03_return_0/main_return_1
+chapter03/04_main_form/main_receive_arguments
+chapter03/07_cin/cin_one_data
+chapter03/07_cin/cin_some_data
+chapter03/07_cin/error
+chapter03/07_cin/getline
+chapter03/08_IO_redirection/add
+
+# ========================================
+# 实验生成的输出文件
+# ========================================
+
+chapter03/08_IO_redirection/error.log
+chapter03/08_IO_redirection/output.txt
